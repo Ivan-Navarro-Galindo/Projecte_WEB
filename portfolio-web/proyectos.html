@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proyectos – PixelCraft</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">Pixel<span>Craft</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html" class="active">Proyectos</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="login.html" class="nav-btn" id="nav-login-btn">Iniciar sesión</a>
+      <button class="nav-btn nav-btn-outline" id="nav-logout-btn" style="display:none;" onclick="logout()">Cerrar sesión</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Portafolio</span>
+      <h1>Nuestros proyectos</h1>
+      <p>Trabajo real para clientes reales. Sin humo.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="app">App</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <div class="project-card" data-category="web">
+          <div class="project-thumb t1"></div>
+          <div class="project-info">
+            <span class="project-tag">Web</span>
+            <h3>EcoMarket</h3>
+            <p>Tienda online sostenible con diseño minimalista y UX de alto rendimiento.</p>
+            <a href="https://github.com" target="_blank" class="project-link">Ver proyecto ↗</a>
+          </div>
+        </div>
+        <div class="project-card" data-category="branding">
+          <div class="project-thumb t2"></div>
+          <div class="project-info">
+            <span class="project-tag">Branding</span>
+            <h3>Nómada Coffee</h3>
+            <p>Identidad visual para cadena de cafeterías con presencia en 5 países.</p>
+            <a href="https://dribbble.com" target="_blank" class="project-link">Ver proyecto ↗</a>
+          </div>
+        </div>
+        <div class="project-card" data-category="app">
+          <div class="project-thumb t3"></div>
+          <div class="project-info">
+            <span class="project-tag">App</span>
+            <h3>FlowTask</h3>
+            <p>App de gestión de tareas con diseño centrado en el foco y la productividad.</p>
+            <a href="https://github.com" target="_blank" class="project-link">Ver proyecto ↗</a>
+          </div>
+        </div>
+        <div class="project-card" data-category="web">
+          <div class="project-thumb t4"></div>
+          <div class="project-info">
+            <span class="project-tag">Web</span>
+            <h3>ArteValencia</h3>
+            <p>Portal cultural para la promoción de artistas locales valencianos.</p>
+            <a href="https://awwwards.com" target="_blank" class="project-link">Ver proyecto ↗</a>
+          </div>
+        </div>
+        <div class="project-card" data-category="branding">
+          <div class="project-thumb t5"></div>
+          <div class="project-info">
+            <span class="project-tag">Branding</span>
+            <h3>Lunar Studio</h3>
+            <p>Rebrand completo para estudio de fotografía con estética oscura y editorial.</p>
+            <a href="https://dribbble.com" target="_blank" class="project-link">Ver proyecto ↗</a>
+          </div>
+        </div>
+        <div class="project-card" data-category="app">
+          <div class="project-thumb t6"></div>
+          <div class="project-info">
+            <span class="project-tag">App</span>
+            <h3>MediTrack</h3>
+            <p>Sistema de seguimiento médico con dashboard analítico e integración IoT.</p>
+            <a href="https://github.com" target="_blank" class="project-link">Ver proyecto ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Pixel<span>Craft</span></a>
+      <p>Estudio creativo digital.<br/>Hecho con ♥ y mucho café.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Páginas</h4>
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-links">
+      <h4>Legal</h4>
+      <a href="#">Privacidad</a>
+      <a href="#">Cookies</a>
+    </div>
+    <div class="footer-social">
+      <h4>Síguenos</h4>
+      <div class="social-row">
+        <a href="https://github.com" target="_blank" rel="noopener" class="social-btn">GitHub</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-btn">Twitter</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 PixelCraft Studio. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

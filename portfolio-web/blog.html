@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog – PixelCraft</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">Pixel<span>Craft</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="login.html" class="nav-btn" id="nav-login-btn">Iniciar sesión</a>
+      <button class="nav-btn nav-btn-outline" id="nav-logout-btn" style="display:none;" onclick="logout()">Cerrar sesión</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Ideas & Reflexiones</span>
+      <h1>El Blog</h1>
+      <p>Diseño, código y creatividad: lo que aprendemos mientras lo hacemos.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container blog-grid">
+      <article class="blog-card featured">
+        <div class="blog-thumb bt1"></div>
+        <div class="blog-content">
+          <span class="project-tag">Diseño</span>
+          <h2><a href="#">Por qué el espacio en blanco es el elemento más poderoso del diseño</a></h2>
+          <p>El silencio visual comunica tanto como el contenido. Exploramos cómo el espacio vacío dirige la atención y da respiro al usuario.</p>
+          <div class="blog-meta">
+            <span>12 Jun 2026</span> · <span>5 min lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-thumb bt2"></div>
+        <div class="blog-content">
+          <span class="project-tag">Desarrollo</span>
+          <h3><a href="#">CSS Grid vs Flexbox: cuándo usar cada uno</a></h3>
+          <p>Una guía práctica para elegir el sistema de layout correcto según el contexto.</p>
+          <div class="blog-meta">
+            <span>3 Jun 2026</span> · <span>4 min lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-thumb bt3"></div>
+        <div class="blog-content">
+          <span class="project-tag">Branding</span>
+          <h3><a href="#">Cómo construir una paleta de colores que dure 10 años</a></h3>
+          <p>Las marcas duraderas no siguen tendencias. Te mostramos el método que usamos.</p>
+          <div class="blog-meta">
+            <span>25 May 2026</span> · <span>6 min lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-thumb bt4"></div>
+        <div class="blog-content">
+          <span class="project-tag">UX</span>
+          <h3><a href="#">Los 7 errores de formularios que pierden clientes</a></h3>
+          <p>Análisis de los fallos más comunes en formularios de contacto y checkout.</p>
+          <div class="blog-meta">
+            <span>18 May 2026</span> · <span>3 min lectura</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Pixel<span>Craft</span></a>
+      <p>Estudio creativo digital.<br/>Hecho con ♥ y mucho café.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Páginas</h4>
+      <a href="index.html">Inicio</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-links">
+      <h4>Legal</h4>
+      <a href="#">Privacidad</a>
+      <a href="#">Cookies</a>
+    </div>
+    <div class="footer-social">
+      <h4>Síguenos</h4>
+      <div class="social-row">
+        <a href="https://github.com" target="_blank" rel="noopener" class="social-btn">GitHub</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-btn">Twitter</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 PixelCraft Studio. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
